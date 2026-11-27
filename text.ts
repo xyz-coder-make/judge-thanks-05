@@ -1,1 +1,11 @@
-export const text = `The desk lamp is still on, though the room has gone dim around it. It makes a little yellow country of the desk: the pen, the saucer, the corner of a notebook, and this page. Outside that country it is all shadow and the shape of a coat on a hook. I will turn the lamp off when I finish, and the country will close, and tomorrow it will open again with a click. You have been in it with me a while, and the yellow has fallen on you too. So thank you, plainly, for that. The bulb is warm and the page is warm where the light rests. Nothing more is needed tonight. The coat on the hook is patient. The switch is within reach. When you leave, take the quiet with you. It is the only thing in this room that is free.`;
+export const text = `There was a line in the third paragraph I nearly cut.
+It was the honest one, and honest lines are easy to lose when you are afraid of how they land.
+
+I kept it.
+You have read it now, which is all of what I wanted.
+
+Most of writing is deciding what stays.
+You make that decision differently, at speed, for people, all afternoon, and you still give the kept lines their weight.
+
+Thank you for that.
+The line stays. The page turns.`;
