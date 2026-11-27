@@ -1,11 +1,16 @@
-export const text = `There was a line in the third paragraph I nearly cut.
-It was the honest one, and honest lines are easy to lose when you are afraid of how they land.
+export const text = `The mug has gone cold at the rim
+and there is a ring on the desk where it sat.
+Small evidence that somebody was here
+long enough to forget a drink.
 
-I kept it.
-You have read it now, which is all of what I wanted.
+You have that proof too,
+in the files behind this one,
+and nobody will ever see it.
 
-Most of writing is deciding what stays.
-You make that decision differently, at speed, for people, all afternoon, and you still give the kept lines their weight.
+Thank you for the hours that leave no mark.
+The stack gets shorter because of them,
+and the entries in it were read
+rather than processed.
 
-Thank you for that.
-The line stays. The page turns.`;
+Pick the mug up on the way out.
+It deserves better than the desk.`;
