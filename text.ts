@@ -1,17 +1,12 @@
-export const text = `You come to this page after a hundred others.
-I picture your thumb on the page edge,
-holding the line in place.
-The kettle beside the screen has gone cold.
-You keep reading.
+export const text = `The cursor blinks at the end of a line.
+You read the next page.
+Then the next.
+Beside the screen, the kettle lets out its last thread of steam and goes quiet.
 
-That patience stays in the room with me.
-It makes me want to write the next sentence plain,
-then the one after it plainer.
-I leave the small mistakes where they land.
+You give each page its full moment.
+Your mug is empty.
+The screen light rests on the kettle's lid, and the room holds still around that little patience.
+I feel it.
 
-You read this once, among so much,
-and give it a little of your time.
 Thank you.
-The kettle is cold now.
-I lift it, set it back on the stove,
-and let the switch click.`;
+The kettle is cold now, and your hand rests flat on the desk.`;
