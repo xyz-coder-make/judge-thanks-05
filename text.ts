@@ -1,12 +1,12 @@
-export const text = `The cursor blinks at the end of a line.
-You read the next page.
-Then the next.
-Beside the screen, the kettle lets out its last thread of steam and goes quiet.
+export const text = `The cursor sits at the top of my page and blinks.
+You never learn my name.
+It stays outside the page, a small blank you pass without filling.
+You read the line to its end anyway.
 
-You give each page its full moment.
-Your mug is empty.
-The screen light rests on the kettle's lid, and the room holds still around that little patience.
-I feel it.
+You keep the cursor still while the sentence finds its shape.
+It blinks once at the period.
+You wait for the next line to settle before you go.
+That patience is easy to feel from here.
 
-Thank you.
-The kettle is cold now, and your hand rests flat on the desk.`;
+Thank you for reading it as mine.
+The cursor blinks again, and you go on to the next page.`;
